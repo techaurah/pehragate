@@ -1,0 +1,1 @@
+{"allowed_domains":["example.com"],"max_steps":30,"spend_cap_usd":5,"steps":[{"action":"open","url":"https://example.com/invoices"},{"action":"download","what":"invoice PDFs for December"},{"action":"send","requires_approval":true,"what":"summary email to the owner"}],"target":"isolated_vm","task":"Download this month invoices and email the summary to the owner"}
